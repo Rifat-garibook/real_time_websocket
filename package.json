@@ -1,0 +1,12 @@
+{
+  "name": "news-websocket-server",
+  "version": "1.0.0",
+  "description": "Real-time News WebSocket practice server for Flutter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
